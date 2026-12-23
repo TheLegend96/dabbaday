@@ -17,17 +17,12 @@
   <a href="https://www.figma.com/proto/ZGi8FQOpS0zqqTPE5LL3Ty/Kiwi-assignment?node-id=82-51451&t=rDjOPFghM5copRt1-1&scaling=min-zoom&content-scaling=fixed&page-id=82%3A46219&starting-point-node-id=82%3A51451">
     <img src="docs/buttons/btn-open-figma-deck.svg" alt="View Case Study Slide Deck in Figma" height="44" />
   </a>
-  &nbsp;&nbsp;
-  <a href="deck/DabbaDay-Case-Study.pdf">
-    <img src="docs/buttons/btn-open-pdf-deck.svg" alt="Read 12-Slide Case Study PDF" height="44" />
-  </a>
 </p>
 
 <p align="center">
   <sub>
     <strong>Live Web Prototype</strong> opens the mobile &amp; desktop web app &nbsp;·&nbsp;
-    <strong>Figma Case Study</strong> opens the interactive slide deck walkthrough &nbsp;·&nbsp;
-    <strong>Case Study PDF</strong> opens the 12-slide presentation
+    <strong>View Case Study in Figma</strong> opens the interactive Figma case-study prototype
   </sub>
 </p>
 
@@ -107,10 +102,6 @@ Every button below opens the exact mobile (`375×812`) or desktop (`1440×900`) 
   <a href="https://www.figma.com/proto/ZGi8FQOpS0zqqTPE5LL3Ty/Kiwi-assignment?node-id=82-51451&t=rDjOPFghM5copRt1-1&scaling=min-zoom&content-scaling=fixed&page-id=82%3A46219&starting-point-node-id=82%3A51451">
     <img src="docs/buttons/btn-open-figma-deck.svg" alt="View Case Study in Figma" height="40" />
   </a>
-  &nbsp;
-  <a href="deck/DabbaDay-Case-Study.pdf">
-    <img src="docs/buttons/btn-open-pdf-deck.svg" alt="Read Case Study PDF" height="40" />
-  </a>
 </p>
 
 ## Repository Structure
@@ -118,7 +109,6 @@ Every button below opens the exact mobile (`375×812`) or desktop (`1440×900`) 
 ```text
 ├── src/                  # React + TypeScript interactive web prototype
 ├── public/images/        # Dish & delivery photography
-├── deck/                 # 12-slide case study (DabbaDay-Case-Study.pdf + index.html)
 └── docs/
     ├── buttons/          # Custom SVG CTA button components for README navigation
     ├── showcase/         # Hero, responsive & flow showcase compositions
