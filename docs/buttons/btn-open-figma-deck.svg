@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="44" viewBox="0 0 268 44" fill="none" role="img" aria-label="View Case Study in Figma">
+  <rect x="0.5" y="0.5" width="267" height="43" rx="21.5" fill="#171717" stroke="#2D2F34" />
+  <path d="M22 14.5a2.5 2.5 0 0 1 2.5-2.5H27v5h-2.5a2.5 2.5 0 0 1-2.5-2.5Zm0 5A2.5 2.5 0 0 1 24.5 17H27v5h-2.5a2.5 2.5 0 0 1-2.5-2.5Zm0 5A2.5 2.5 0 0 1 24.5 22H27v2.5a2.5 2.5 0 0 1-5 0ZM27 12h2.5a2.5 2.5 0 0 1 0 5H27v-5Zm0 7.5a2.5 2.5 0 1 1 5 0 2.5 2.5 0 0 1-5 0Z" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="41" y="27" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="-0.2">View Case Study in Figma</text>
+  <path d="M238 26L247 17M247 17H240.5M247 17V23.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
