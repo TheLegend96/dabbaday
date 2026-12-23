@@ -1,30 +1,16 @@
-<p align="center">
-  <img src="docs/showcase/hero-banner.png" alt="DabbaDay — Meals that fit real life showcase" width="100%" />
-</p>
+<img src="docs/showcase/hero-banner.png" alt="DabbaDay — Meals that fit real life showcase" width="100%" />
 
-<h1 align="center">DabbaDay</h1>
+# DabbaDay
 
-<p align="center">
-  <strong>Meals that fit real life.</strong><br />
-  Product design case study and interactive web prototype for a flexible prepaid home-style meal subscription.
-</p>
+**Meals that fit real life.**  
+Product design case study and interactive web prototype for a flexible prepaid home-style meal subscription.
 
-<p align="center">
-  <a href="https://dabbaday.vercel.app">
-    <img src="docs/buttons/btn-open-live-app.svg" alt="Open Live Web Prototype on Vercel" height="44" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.figma.com/proto/ZGi8FQOpS0zqqTPE5LL3Ty/Kiwi-assignment?node-id=82-51451&t=rDjOPFghM5copRt1-1&scaling=min-zoom&content-scaling=fixed&page-id=82%3A46219&starting-point-node-id=82%3A51451">
-    <img src="docs/buttons/btn-open-figma-deck.svg" alt="View Case Study Slide Deck in Figma" height="44" />
-  </a>
-</p>
+<a href="https://dabbaday.vercel.app"><img src="docs/buttons/btn-open-live-app.png" alt="Open Live Web App" height="54" /></a>&nbsp;<a href="https://www.figma.com/proto/ZGi8FQOpS0zqqTPE5LL3Ty/Kiwi-assignment?node-id=82-51451&t=rDjOPFghM5copRt1-1&scaling=min-zoom&content-scaling=fixed&page-id=82%3A46219&starting-point-node-id=82%3A51451"><img src="docs/buttons/btn-open-figma-deck.png" alt="View Case Study in Figma" height="54" /></a>
 
-<p align="center">
-  <sub>
-    <strong>Live Web Prototype</strong> opens the mobile &amp; desktop web app &nbsp;·&nbsp;
-    <strong>View Case Study in Figma</strong> opens the interactive Figma case-study prototype
-  </sub>
-</p>
+> **Tip:** Use mobile responsive breakpoints (`375px–430px`) in browser DevTools—or open the live preview link directly on your phone—for the best experience.
+
+- **Open Live Web App** — Launches the interactive React + TypeScript prototype at `dabbaday.vercel.app`.
+- **View Case Study in Figma** — Opens the clickable case-study walkthrough inside Figma.
 
 ---
 
@@ -48,9 +34,7 @@ Prepaid meal subscriptions remove daily cooking friction, yet fail when subscrib
 
 Designed mobile-first at `375px` for comfortable one-handed thumb interactions, with responsive multi-column composition adapting cleanly to desktop (`1440px`).
 
-<p align="center">
-  <img src="docs/showcase/responsive-web-view.png" alt="DabbaDay responsive web view on 1440px desktop and 375px mobile" width="100%" />
-</p>
+<img src="docs/showcase/responsive-web-view.png" alt="DabbaDay responsive web view on 1440px desktop and 375px mobile" width="100%" />
 
 ---
 
@@ -58,15 +42,11 @@ Designed mobile-first at `375px` for comfortable one-handed thumb interactions, 
 
 ### 1 · Meal Change, Skip Feedback & Balance Update
 
-<p align="center">
-  <img src="docs/showcase/change-flow-strip.png" alt="Meal management flow showing 9 PM cutoff badge, dimmed skip state, coin flip to 19 Meals, and confirmation" width="100%" />
-</p>
+<img src="docs/showcase/change-flow-strip.png" alt="Meal management flow showing 9 PM cutoff badge, dimmed skip state, coin flip to 19 Meals, and confirmation" width="100%" />
 
 ### 2 · Multi-Horizon Planning & Cycle-End Credit Trust
 
-<p align="center">
-  <img src="docs/showcase/planning-and-trust.png" alt="My Meals Day view, Week view, Going away multi-day pause, and Meals details credit ledger" width="100%" />
-</p>
+<img src="docs/showcase/planning-and-trust.png" alt="My Meals Day view, Week view, Going away multi-day pause, and Meals details credit ledger" width="100%" />
 
 ---
 
@@ -76,33 +56,27 @@ Every button below opens the exact mobile (`375×812`) or desktop (`1440×900`) 
 
 | Screen | Open Capture | What It Shows |
 | :--- | :--- | :--- |
-| **Home · Mobile** | <a href="docs/screenshots/mobile-home.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Home Mobile Screenshot" height="32" /></a> | Live delivery card, tomorrow's meals, weekly preview & liquid-glass nav |
-| **Home · Desktop Web** | <a href="docs/screenshots/web-desktop-home.png"><img src="docs/buttons/btn-desktop-screen.svg" alt="Open Home Desktop Web Screenshot" height="32" /></a> | Multi-column responsive grid with full-week cards |
-| **Live Delivery Tracker** | <a href="docs/screenshots/mobile-tracker.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Live Tracker Screenshot" height="32" /></a> | Preparing → Out for delivery → Delivered steps & door-hook note |
-| **My Meals · Day View** | <a href="docs/screenshots/mobile-meals-day.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open My Meals Day Screenshot" height="32" /></a> | Single-date lunch & dinner controls + Going away? card |
-| **My Meals · Week (Mobile)** | <a href="docs/screenshots/mobile-meals-week.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open My Meals Week Mobile Screenshot" height="32" /></a> | Daily groups showing closed vs. open 9 PM edit deadlines |
-| **My Meals · Week (Desktop)** | <a href="docs/screenshots/web-desktop-meals-week.png"><img src="docs/buttons/btn-desktop-screen.svg" alt="Open My Meals Week Desktop Screenshot" height="32" /></a> | Two-column weekly meal status overview |
-| **Advance Day Check-in** | <a href="docs/screenshots/mobile-advance-day.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Advance Day Sheet Screenshot" height="32" /></a> | Early confirmation sheet for upcoming Mon–Fri meals from Home |
-| **Meal Sheet (9 PM Cutoff)** | <a href="docs/screenshots/mobile-manage-keep.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Meal Sheet Keep State Screenshot" height="32" /></a> | Progressive Keep, Swap, or Skip sheet with inline cutoff pill |
-| **Skip Preview (Dimmed)** | <a href="docs/screenshots/mobile-manage-skip.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Skip Dimmed Preview Screenshot" height="32" /></a> | Grayscale dish preview + optional skip reason chips |
-| **Skip Confirmation (`19 Meals`)** | <a href="docs/screenshots/mobile-skip-success.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Skip Confirmation Screenshot" height="32" /></a> | Coin flip balance update (`18 → 19 Meals`) + Undo recovery |
-| **Going Away? Multi-Day Pause** | <a href="docs/screenshots/mobile-pause.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Going Away Pause Screenshot" height="32" /></a> | Range selection & presets showing exact paused meal credits (`+6`) |
-| **Meals Details Ledger** | <a href="docs/screenshots/mobile-meals-details.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Meals Details Ledger Screenshot" height="32" /></a> | Cycle-end extension bar, credit filters & Help/Support entry |
-| **Profile & Preferences** | <a href="docs/screenshots/mobile-profile.png"><img src="docs/buttons/btn-mobile-screen.svg" alt="Open Profile Screen Screenshot" height="32" /></a> | Plan balance card, kitchen taste defaults, address & WhatsApp nudge |
+| **Home · Mobile** | <a href="docs/screenshots/mobile-home.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Home Mobile Screenshot" height="38" /></a> | Live delivery card, tomorrow's meals, weekly preview & liquid-glass nav |
+| **Home · Desktop Web** | <a href="docs/screenshots/web-desktop-home.png"><img src="docs/buttons/btn-desktop-screen.png" alt="Open Home Desktop Web Screenshot" height="38" /></a> | Multi-column responsive grid with full-week cards |
+| **Live Delivery Tracker** | <a href="docs/screenshots/mobile-tracker.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Live Tracker Screenshot" height="38" /></a> | Preparing → Out for delivery → Delivered steps & door-hook note |
+| **My Meals · Day View** | <a href="docs/screenshots/mobile-meals-day.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open My Meals Day Screenshot" height="38" /></a> | Single-date lunch & dinner controls + Going away? card |
+| **My Meals · Week (Mobile)** | <a href="docs/screenshots/mobile-meals-week.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open My Meals Week Mobile Screenshot" height="38" /></a> | Daily groups showing closed vs. open 9 PM edit deadlines |
+| **My Meals · Week (Desktop)** | <a href="docs/screenshots/web-desktop-meals-week.png"><img src="docs/buttons/btn-desktop-screen.png" alt="Open My Meals Week Desktop Screenshot" height="38" /></a> | Two-column weekly meal status overview |
+| **Advance Day Check-in** | <a href="docs/screenshots/mobile-advance-day.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Advance Day Sheet Screenshot" height="38" /></a> | Early confirmation sheet for upcoming Mon–Fri meals from Home |
+| **Meal Sheet (9 PM Cutoff)** | <a href="docs/screenshots/mobile-manage-keep.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Meal Sheet Keep State Screenshot" height="38" /></a> | Progressive Keep, Swap, or Skip sheet with inline cutoff pill |
+| **Skip Preview (Dimmed)** | <a href="docs/screenshots/mobile-manage-skip.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Skip Dimmed Preview Screenshot" height="38" /></a> | Grayscale dish preview + optional skip reason chips |
+| **Skip Confirmation (`19 Meals`)** | <a href="docs/screenshots/mobile-skip-success.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Skip Confirmation Screenshot" height="38" /></a> | Coin flip balance update (`18 → 19 Meals`) + Undo recovery |
+| **Going Away? Multi-Day Pause** | <a href="docs/screenshots/mobile-pause.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Going Away Pause Screenshot" height="38" /></a> | Range selection & presets showing exact paused meal credits (`+6`) |
+| **Meals Details Ledger** | <a href="docs/screenshots/mobile-meals-details.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Meals Details Ledger Screenshot" height="38" /></a> | Cycle-end extension bar, credit filters & Help/Support entry |
+| **Profile & Preferences** | <a href="docs/screenshots/mobile-profile.png"><img src="docs/buttons/btn-mobile-screen.png" alt="Open Profile Screen Screenshot" height="38" /></a> | Plan balance card, kitchen taste defaults, address & WhatsApp nudge |
 
 ---
 
 ## Quick Links
 
-<p align="left">
-  <a href="https://dabbaday.vercel.app">
-    <img src="docs/buttons/btn-open-live-app.svg" alt="Open Live Web Prototype" height="40" />
-  </a>
-  &nbsp;
-  <a href="https://www.figma.com/proto/ZGi8FQOpS0zqqTPE5LL3Ty/Kiwi-assignment?node-id=82-51451&t=rDjOPFghM5copRt1-1&scaling=min-zoom&content-scaling=fixed&page-id=82%3A46219&starting-point-node-id=82%3A51451">
-    <img src="docs/buttons/btn-open-figma-deck.svg" alt="View Case Study in Figma" height="40" />
-  </a>
-</p>
+<a href="https://dabbaday.vercel.app"><img src="docs/buttons/btn-open-live-app.png" alt="Open Live Web App" height="50" /></a>&nbsp;<a href="https://www.figma.com/proto/ZGi8FQOpS0zqqTPE5LL3Ty/Kiwi-assignment?node-id=82-51451&t=rDjOPFghM5copRt1-1&scaling=min-zoom&content-scaling=fixed&page-id=82%3A46219&starting-point-node-id=82%3A51451"><img src="docs/buttons/btn-open-figma-deck.png" alt="View Case Study in Figma" height="50" /></a>
+
+> Use mobile responsive breakpoints (`375px–430px`) for the best experience.
 
 ## Repository Structure
 
@@ -110,7 +84,7 @@ Every button below opens the exact mobile (`375×812`) or desktop (`1440×900`) 
 ├── src/                  # React + TypeScript interactive web prototype
 ├── public/images/        # Dish & delivery photography
 └── docs/
-    ├── buttons/          # Custom SVG CTA button components for README navigation
+    ├── buttons/          # High-DPI CTA button assets for README navigation
     ├── showcase/         # Hero, responsive & flow showcase compositions
     └── screenshots/      # Mobile (375px) & desktop web (1440px) captures
 ```
